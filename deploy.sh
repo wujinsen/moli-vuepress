@@ -16,10 +16,10 @@ git init
 git add -A
 git commit -m 'deploy'
 
-# 如果你想要部署到 https://USERNAME.github.io
-git push -f git@github.com:wujinsen/wujinsen.github.io.git main
+# 用户站点根路径：https://USERNAME.github.io
+# git push -f git@github.com:wujinsen/wujinsen.github.io.git main
 
-# 如果发布到 https://USERNAME.github.io/<REPO>  REPO=github上的项目
-# git push -f git@github.com:USERNAME/<REPO>.git master:gh-pages
+# 项目站点：https://wujinsen.github.io/moli-vuepress/
+git push -f git@github.com:wujinsen/moli-vuepress.git main:gh-pages
 
 cd -

@@ -24,7 +24,7 @@ module.exports = {
   },
   head,
   serviceWorker: true,
-  base: "/",
+  base: "/moli-vuepress/",
   markdown: {
     lineNumbers: false,
   },
@@ -32,13 +32,13 @@ module.exports = {
     [
       "sitemap",
       {
-        hostname: "https://wujinsen.github.io",
+        hostname: "https://wujinsen.github.io/moli-vuepress",
       },
     ],
     [
       "feed",
       {
-        canonical_base: "https://wujinsen.github.io",
+        canonical_base: "https://wujinsen.github.io/moli-vuepress",
       },
     ],
   ],
