@@ -24,15 +24,11 @@ tags:
 
 - 站点：<https://wujinsen.github.io/moli-vuepress/>
 
-### 首次部署 GitHub Pages（只需做一次）
+### 部署（GitHub Actions）
 
 1. 打开仓库 [Settings → Pages](https://github.com/wujinsen/moli-vuepress/settings/pages)
-2. **Build and deployment → Source** 选择 **Deploy from a branch**
-3. **Branch** 选 `gh-pages`，文件夹选 `/ (root)`，保存
-4. 把本仓库 `main` 分支的改动 push 上去，等待 [Actions · Deploy Pages](https://github.com/wujinsen/moli-vuepress/actions/workflows/deploy-pages.yml) 跑完（会生成 `gh-pages` 分支）
-5. 几分钟后访问上面的线上地址
-
-若之前选过 **GitHub Actions** 作为 Pages 来源且部署失败，请改回 **Deploy from a branch → gh-pages**。
+2. **Build and deployment → Source** 选择 **GitHub Actions**
+3. 向 `main` 分支 push 后，[Deploy Pages](https://github.com/wujinsen/moli-vuepress/actions/workflows/deploy-pages.yml) 会自动构建并发布
 
 ### 本地开发
 

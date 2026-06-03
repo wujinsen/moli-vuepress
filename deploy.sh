@@ -19,7 +19,9 @@ git commit -m 'deploy'
 # 用户站点根路径：https://USERNAME.github.io
 # git push -f git@github.com:wujinsen/wujinsen.github.io.git main
 
-# 项目站点：https://wujinsen.github.io/moli-vuepress/
-git push -f git@github.com:wujinsen/moli-vuepress.git main:gh-pages
+# 项目站点（推荐用 GitHub Actions 部署，push main 即可）：
+# https://wujinsen.github.io/moli-vuepress/
+# 若改用手动推 gh-pages 分支，取消下一行注释：
+# git push -f git@github.com:wujinsen/moli-vuepress.git main:gh-pages
 
 cd -
