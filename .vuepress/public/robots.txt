@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wujinsen.github.io/moli-vuepress/sitemap.xml
+Sitemap: https://blog.wu-jinsen.com/sitemap.xml

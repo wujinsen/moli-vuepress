@@ -5,6 +5,7 @@ const { zhSidebar, enSidebar, jaSidebar } = require("./config/sidebar");
 module.exports = {
   title: "茉莉",
   description: "茉莉的个人网站",
+  patterns: ["**/*.md", "!DEVELOPMENT.md"],
   locales: {
     "/": {
       lang: "zh-CN",
@@ -24,7 +25,7 @@ module.exports = {
   },
   head,
   serviceWorker: true,
-  base: "/moli-vuepress/",
+  base: "/",
   markdown: {
     lineNumbers: false,
   },
@@ -32,13 +33,13 @@ module.exports = {
     [
       "sitemap",
       {
-        hostname: "https://wujinsen.github.io/moli-vuepress",
+        hostname: "https://blog.wu-jinsen.com",
       },
     ],
     [
       "feed",
       {
-        canonical_base: "https://wujinsen.github.io/moli-vuepress",
+        canonical_base: "https://blog.wu-jinsen.com",
       },
     ],
   ],
